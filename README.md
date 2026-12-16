@@ -56,3 +56,10 @@ Each image is the official visual asset used by that hub's own README. Select an
 - **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)
 
 Lists this CRM workspace for portfolio discovery while keeping its implementation and product status independent. The directory link is a discovery aid, not a claim of production readiness, external validation, search ranking, or a technical integration.
+
+
+## CRM Domain Architecture
+
+![TRTT-VOYAGE CRM domain architecture](assets/diagrams/crm-domain-architecture.svg)
+
+This diagram is a conceptual map of the CRM workspace: people and accounts, leads and pipeline, activities and follow-ups, insights, and governance boundaries. It documents domain responsibilities only; it does not claim that external services, shared data flows, or production integrations are live.

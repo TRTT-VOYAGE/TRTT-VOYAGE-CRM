@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">TRTT Voyage CRM — Domain Architecture Map</title>
+  <desc id="desc">A conceptual CRM domain map showing people and accounts, leads and pipeline, activities and follow-ups, reporting, and governance boundaries. It does not imply live integrations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#0B0E1C"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .h{font:700 34px Inter,Arial,sans-serif;fill:#fff}.sub{font:500 16px Inter,Arial,sans-serif;fill:#E98BAF;letter-spacing:2px}
+      .node{fill:#151B38;stroke:#B77991;stroke-width:2}.node2{fill:#121D31;stroke:#67E8F9;stroke-width:2}
+      .nt{font:700 20px Inter,Arial,sans-serif;fill:#fff}.st{font:14px Inter,Arial,sans-serif;fill:#CBD5E1}
+      .line{stroke:#D6A542;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.small{font:12px Inter,Arial,sans-serif;fill:#94A3B8}
+    </style>
+  </defs>
+  <rect width="1200" height="620" rx="28" fill="url(#bg)"/>
+  <circle cx="1060" cy="90" r="130" fill="#7851A9" opacity=".12"/>
+  <circle cx="160" cy="540" r="170" fill="#E98BAF" opacity=".07"/>
+  <text x="64" y="74" class="sub">TRTT VOYAGE · PRODUCT DOMAIN MAP</text>
+  <text x="64" y="122" class="h">TRTT-VOYAGE CRM</text>
+  <text x="64" y="153" class="st">A clear view of the CRM workspace and its conceptual domain boundaries</text>
+  <rect x="440" y="190" width="320" height="86" rx="16" fill="#1B2345" stroke="url(#gold)" stroke-width="3" filter="url(#glow)"/>
+  <text x="600" y="225" text-anchor="middle" class="nt">CRM WORKSPACE</text>
+  <text x="600" y="250" text-anchor="middle" class="st">Customer relationship operations</text>
+  <path class="line" d="M600 276 V322 M200 322 H1000 M200 322 V356 M467 322 V356 M733 322 V356 M1000 322 V356"/>
+  <rect x="64" y="356" width="272" height="132" rx="14" class="node"/>
+  <text x="200" y="395" text-anchor="middle" class="nt">People &amp; Accounts</text>
+  <text x="200" y="426" text-anchor="middle" class="st">Contacts · Companies</text>
+  <text x="200" y="450" text-anchor="middle" class="st">Ownership · Segments</text>
+  <rect x="331" y="356" width="272" height="132" rx="14" class="node2"/>
+  <text x="467" y="395" text-anchor="middle" class="nt">Leads &amp; Pipeline</text>
+  <text x="467" y="426" text-anchor="middle" class="st">Lead qualification</text>
+  <text x="467" y="450" text-anchor="middle" class="st">Stages · Opportunities</text>
+  <rect x="597" y="356" width="272" height="132" rx="14" class="node"/>
+  <text x="733" y="395" text-anchor="middle" class="nt">Activities</text>
+  <text x="733" y="426" text-anchor="middle" class="st">Calls · Emails · Meetings</text>
+  <text x="733" y="450" text-anchor="middle" class="st">Notes · Follow-ups</text>
+  <rect x="864" y="356" width="272" height="132" rx="14" class="node2"/>
+  <text x="1000" y="395" text-anchor="middle" class="nt">Insights &amp; Reports</text>
+  <text x="1000" y="426" text-anchor="middle" class="st">Operational summaries</text>
+  <text x="1000" y="450" text-anchor="middle" class="st">Evidence-led metrics</text>
+  <path d="M200 488 V520 H1000 V488" class="line" opacity=".55"/>
+  <rect x="270" y="520" width="660" height="54" rx="12" fill="#10182A" stroke="#D6A542" stroke-width="1.5"/>
+  <text x="600" y="553" text-anchor="middle" class="st">OWNER GOVERNANCE · PRIVACY · VALIDATION · AUDIT BOUNDARIES</text>
+  <text x="64" y="600" class="small">CONCEPTUAL DOMAIN MAP · NOT A CLAIM OF LIVE INTEGRATION OR PRODUCTION READINESS</text>
+</svg>
